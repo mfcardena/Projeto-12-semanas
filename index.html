@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>Projeto 12 Semanas</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:#fff;font-family:Arial,sans-serif}
+header{padding:25px 20px;background:#111;border-bottom:1px solid #292929}
+.logo{color:#a4ff65;font-size:13px;letter-spacing:3px;font-weight:bold}
+h1{font-size:27px;margin:12px 0 5px}
+.sub{color:#999;font-size:13px}
+main{padding:18px 16px 95px;max-width:650px;margin:auto}
+h2{font-size:21px;margin:15px 0}
+h3{font-size:16px}
+.card{background:#171717;border:1px solid #292929;border-radius:15px;padding:17px;margin:13px 0}
+.green{color:#a4ff65}
+.big{font-size:32px;font-weight:bold}
+.muted{color:#999;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+button{background:#a4ff65;color:#111;border:0;border-radius:10px;padding:13px;font-weight:bold;font-size:14px;cursor:pointer}
+nav{position:fixed;bottom:0;left:0;right:0;background:#151515;display:flex;justify-content:space-around;padding:10px 2px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #333}
+nav button{background:transparent;color:#aaa;padding:9px 5px;font-size:12px}
+nav button.active{color:#a4ff65}
+.page{display:none}
+.page.active{display:block}
+input{background:#222;border:1px solid #444;color:white;padding:12px;border-radius:8px;width:100%;margin:7px 0}
+.check{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #292929}
+.check input{width:20px;height:20px;accent-color:#a4ff65}
+.progress{height:9px;background:#333;border-radius:20px;overflow:hidden;margin:12px 0}
+.progress div{height:100%;background:#a4ff65;width:0}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">SEU PROJETO • 2026</div>
+ <h1>PROJETO <span class="green">12 SEMANAS</span></h1>
+ <div class="sub">Treino • Alimentação • Evolução</div>
+</header>
+
+<main>
+<section id="inicio" class="page active">
+ <h2>Olá! Vamos evoluir? 💪</h2>
+ <div class="card">
+  <div class="muted">SUA JORNADA</div>
+  <div class="big green" id="week">Semana 1</div>
+  <div class="progress"><div id="bar"></div></div>
+  <div class="muted" id="days">Preparação para começar em 01/12/2026</div>
+ </div>
+ <div class="grid">
+  <div class="card"><div class="muted">DURAÇÃO</div><div class="big">12</div><div class="muted">Semanas</div></div>
+  <div class="card"><div class="muted">OBJETIVO</div><div class="big green">💪</div><div class="muted">Mais força e massa</div></div>
+ </div>
+ <div class="card">
+  <h3>Seu foco</h3>
+  <p>Fortalecer pernas, braços, peitoral e costas, melhorar o condicionamento e acompanhar sua evolução.</p>
+ </div>
+ <div class="card">
+  <h3>Checklist de hoje</h3>
+  <label class="check"><input type="checkbox" data-save="agua"> Beber água</label>
+  <label class="check"><input type="checkbox" data-save="treino"> Fazer o treino programado</label>
+  <label class="check"><input type="checkbox" data-save="alimentacao"> Seguir a alimentação</label>
+  <label class="check"><input type="checkbox" data-save="sono"> Priorizar o descanso</label>
+ </div>
+</section>
+
+<section id="treinos" class="page">
+ <h2>🏋️ Meus treinos</h2>
+ <div class="card">
+  <h3 class="green">Treino A — Peito, ombros e tríceps</h3>
+  <div class="check"><input type="checkbox"> Supino máquina — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Supino inclinado — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Crucifixo — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Desenvolvimento — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Tríceps pulley — 3 x 12</div>
+ </div>
+ <div class="card">
+  <h3 class="green">Treino B — Costas e bíceps</h3>
+  <div class="check"><input type="checkbox"> Puxada frontal — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Remada baixa — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Remada máquina — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Rosca direta — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Rosca martelo — 3 x 12</div>
+ </div>
+ <div class="card">
+  <h3 class="green">Treino C — Pernas completas</h3>
+  <div class="check"><input type="checkbox"> Leg press — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Cadeira extensora — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Mesa flexora — 3 x 12</div>
+  <div class="check"><input type="checkbox"> Agachamento guiado — 3 x 10</div>
+  <div class="check"><input type="checkbox"> Panturrilha — 3 x 15</div>
+ </div>
+ <p class="muted">Ajustar cargas e exercícios à sua condição física e orientação do profissional da academia. Respeite a recuperação muscular.</p>
+</section>
+
+<section id="alimentacao" class="page">
+ <h2>🥗 Alimentação</h2>
+ <div class="card">
+  <h3 class="green">Meu planejamento diário</h3>
+  <p><b>Café da manhã</b></p>
+  <p class="muted">Ovos, pão integral e fruta.</p>
+  <p><b>Lanche da manhã</b></p>
+  <p class="muted">Iogurte natural e fruta.</p>
+  <p><b>Almoço</b></p>
+  <p class="muted">Arroz, feijão, carne magra e salada.</p>
+  <p><b>Lanche da tarde</b></p>
+  <p class="muted">Whey protein e fruta, conforme necessidade.</p>
+  <p><b>Jantar</b></p>
+  <p class="muted">Proteína, legumes e carboidrato.</p>
+  <p><b>Ceia</b></p>
+  <p class="muted">Iogurte ou outra opção proteica.</p>
+ </div>
+ <div class="card">
+  <h3>Horário das refeições</h3>
+  <p class="muted">Os horários serão ajustados conforme o horário do seu treino: 09h30, 13h ou 18h30.</p>
+ </div>
+</section>
+
+<section id="evolucao" class="page">
+ <h2>📈 Minha evolução</h2>
+ <div class="card">
+  <h3>Registrar medidas</h3>
+  <label class="muted">Peso (kg)</label>
+  <input id="peso" type="number" step="0.1" placeholder="Ex.: 73">
+  <label class="muted">Cintura (cm)</label>
+  <input id="cintura" type="number" step="0.1" placeholder="Ex.: 95">
+  <button onclick="salvar()">SALVAR MEDIDAS</button>
+  <p id="resultado" class="green"></p>
+ </div>
+ <div class="card">
+  <h3>Último registro</h3>
+  <div id="ultimo" class="muted">Ainda não existem registros.</div>
+ </div>
+</section>
+</main>
+
+<nav>
+ <button class="active" onclick="abrir('inicio',this)">⌂<br>Início</button>
+ <button onclick="abrir('treinos',this)">🏋️<br>Treinos</button>
+ <button onclick="abrir('alimentacao',this)">🥗<br>Comida</button>
+ <button onclick="abrir('evolucao',this)">📈<br>Evolução</button>
+</nav>
+
+<script>
+function abrir(id,btn){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+ btn.classList.add('active');
+}
+document.querySelectorAll('[data-save]').forEach(c=>{
+ c.checked=localStorage.getItem(c.dataset.save)==='true';
+ c.addEventListener('change',()=>localStorage.setItem(c.dataset.save,c.checked));
+});
+document.querySelectorAll('#treinos input[type=checkbox]').forEach((c,i)=>{
+ c.checked=localStorage.getItem('ex'+i)==='true';
+ c.addEventListener('change',()=>localStorage.setItem('ex'+i,c.checked));
+});
+function salvar(){
+ let p=document.getElementById('peso').value;
+ let c=document.getElementById('cintura').value;
+ if(!p&&!c){alert('Informe pelo menos uma medida.');return;}
+ let registro={peso:p,cintura:c,data:new Date().toLocaleDateString('pt-BR')};
+ localStorage.setItem('medidas',JSON.stringify(registro));
+ mostrar();
+ document.getElementById('resultado').textContent='Medidas salvas!';
+}
+function mostrar(){
+ let r=JSON.parse(localStorage.getItem('medidas')||'null');
+ if(r)document.getElementById('ultimo').textContent=
+ 'Data: '+r.data+' | Peso: '+(r.peso||'—')+' kg | Cintura: '+(r.cintura||'—')+' cm';
+}
+mostrar();
+let inicio=new Date(2026,11,1);
+let hoje=new Date(); hoje.setHours(0,0,0,0);
+let dias=Math.floor((hoje-inicio)/86400000);
+let semana=Math.max(1,Math.min(12,Math.floor(Math.max(0,dias)/7)+1));
+document.getElementById('week').textContent='Semana '+semana;
+document.getElementById('bar').style.width=(Math.max(0,Math.min(100,(dias+1)/84*100)))+'%';
+document.getElementById('days').textContent=dias<0?
+'Começamos em 01/12/2026 • Faltam '+(-dias)+' dias':
+'Dia '+Math.min(84,dias+1)+' de 84';
+</script>
+</body>
+</html>
