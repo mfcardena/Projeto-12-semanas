@@ -36,10 +36,6 @@ input{background:#222;border:1px solid #444;color:white;padding:12px;border-radi
 </style>
 </head>
  <script>
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./service-worker.js");
-}
- </script>
 <body>
 <header>
  <div class="logo">SEU PROJETO • 2026</div>
@@ -189,6 +185,13 @@ document.getElementById('bar').style.width=(Math.max(0,Math.min(100,(dias+1)/84*
 document.getElementById('days').textContent=dias<0?
 'Começamos em 01/12/2026 • Faltam '+(-dias)+' dias':
 'Dia '+Math.min(84,dias+1)+' de 84';
+</script>
+ <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
 </script>
 </body>
 </html>
