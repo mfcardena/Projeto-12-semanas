@@ -7,48 +7,177 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090909">
 <title>Projeto 12 Semanas</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#090909;color:#fff;font-family:Arial,sans-serif}
-header{padding:25px 20px;background:#111;border-bottom:1px solid #292929}
-.logo{color:#a4ff65;font-size:13px;letter-spacing:3px;font-weight:bold}
-h1{font-size:27px;margin:12px 0 5px}
-.sub{color:#999;font-size:13px}
-main{padding:18px 16px 95px;max-width:650px;margin:auto}
-h2{font-size:21px;margin:15px 0}
-h3{font-size:16px}
-.card{background:#171717;border:1px solid #292929;border-radius:15px;padding:17px;margin:13px 0}
-.green{color:#a4ff65}
-.big{font-size:32px;font-weight:bold}
-.muted{color:#999;font-size:13px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-button{background:#a4ff65;color:#111;border:0;border-radius:10px;padding:13px;font-weight:bold;font-size:14px;cursor:pointer}
-nav{position:fixed;bottom:0;left:0;right:0;background:#151515;display:flex;justify-content:space-around;padding:10px 2px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #333}
-nav button{background:transparent;color:#aaa;padding:9px 5px;font-size:12px}
-nav button.active{color:#a4ff65}
-.page{display:none}
-.page.active{display:block}
-input{background:#222;border:1px solid #444;color:white;padding:12px;border-radius:8px;width:100%;margin:7px 0}
-.check{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #292929}
-.check input{width:20px;height:20px;accent-color:#a4ff65}
-.progress{height:9px;background:#333;border-radius:20px;overflow:hidden;margin:12px 0}
-.progress div{height:100%;background:#a4ff65;width:0}
-/* AUMENTO DE 50% PARA CELULAR */
-@media (max-width: 600px) {
-  body {
-    font-size: 1.5em;
-  }
 
-  button, input, select, textarea {
-    font-size: 1.5em;
-    min-height: 48px;
-  }
-
-  .icon, svg, img {
-    transform: scale(1.5);
-  }
+* {
+  box-sizing: border-box;
 }
-</style>
+
+body {
+  margin: 0;
+  background: #090909;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+}
+
+header {
+  padding: 30px 20px;
+  background: #111;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  color: #a4ff65;
+  font-size: 18px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 36px;
+  margin: 15px 0 8px;
+}
+
+.sub {
+  color: #999;
+  font-size: 18px;
+}
+
+main {
+  padding: 22px 18px 110px;
+  max-width: 650px;
+  margin: auto;
+}
+
+h2 {
+  font-size: 30px;
+  margin: 20px 0;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+p {
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.card {
+  background: #171717;
+  border: 1px solid #292929;
+  border-radius: 15px;
+  padding: 22px;
+  margin: 16px 0;
+}
+
+.green {
+  color: #a4ff65;
+}
+
+.big {
+  font-size: 46px;
+  font-weight: bold;
+}
+
+.muted {
+  color: #999;
+  font-size: 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+button {
+  background: #a4ff65;
+  color: #111;
+  border: 0;
+  border-radius: 10px;
+  padding: 17px 12px;
+  font-weight: bold;
+  font-size: 19px;
+  min-height: 58px;
+  cursor: pointer;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #151515;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 2px calc(12px + env(safe-area-inset-bottom));
+  border-top: 1px solid #333;
+}
+
+nav button {
+  background: transparent;
+  color: #aaa;
+  padding: 12px 5px;
+  font-size: 18px;
+  min-height: 65px;
+}
+
+nav button.active {
+  color: #a4ff65;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+input {
+  background: #222;
+  border: 1px solid #444;
+  color: white;
+  padding: 16px;
+  border-radius: 8px;
+  width: 100%;
+  margin: 9px 0;
+  font-size: 19px;
+  min-height: 55px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid #292929;
+  font-size: 19px;
+}
+
+.check input {
+  width: 27px;
+  height: 27px;
+  min-height: 27px;
+  flex-shrink: 0;
+  accent-color: #a4ff65;
+}
+
+.progress {
+  height: 12px;
+  background: #333;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.progress div {
+  height: 100%;
+  background: #a4ff65;
+  width: 0;
+}
+
  <link rel="manifest" href="./manifest.json">
 <meta name="theme-color" content="#000000">
 </head>
