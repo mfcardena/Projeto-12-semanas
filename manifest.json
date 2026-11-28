@@ -1,0 +1,13 @@
+
+{
+  "name": "Projeto 12 Semanas",
+  "short_name": "12 Semanas",
+  "description": "Seu programa de treino e alimentação de 12 semanas",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": []
+}
