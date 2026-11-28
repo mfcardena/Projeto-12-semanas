@@ -2,6 +2,7 @@
   "name": "Projeto 12 Semanas",
   "short_name": "12 Semanas",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000000",
